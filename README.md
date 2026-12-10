@@ -1,8 +1,8 @@
-# Syncfusion® Angular DOCX Editor – Template Designer
+# Syncfusion® Angular DOCX Editor – Track changes
 
 ## Introduction
 
-This sample demonstrates the track changes support for RTF Document in [Syncfusion® Angular DOCX Editor](https://www.syncfusion.com/docx-editor-sdk/angular-docx-editor?utm_source=github&utm_medium=listing&utm_campaign=github-github-documenteditor-examples) integrated with ASP.NET Core backend.
+This sample demonstrates the track changes support in [Syncfusion® Angular DOCX Editor](https://www.syncfusion.com/docx-editor-sdk/angular-docx-editor?utm_source=github&utm_medium=listing&utm_campaign=github-github-documenteditor-examples) integrated with ASP.NET Core backend.
 
 ## Project Features
 
